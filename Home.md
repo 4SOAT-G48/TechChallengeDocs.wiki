@@ -12,7 +12,11 @@
 
 <p>Informações requeridas na fase 01</p>
 
-* Repositório: [GitHub](https://github.com/4SOAT-G48/TechChallenge);
+* Repositórios (todos são publicos): 
+  * [Microserviço Pedido](https://github.com/4SOAT-G48/TechChallengePedido): trata as partes do cliente, produto e pedido;
+  * [Microserviço Pagamento](https://github.com/4SOAT-G48/TechChallengePagamento): trata da parte de pagamento;
+  * [Microserviço Produção](https://github.com/4SOAT-G48/TechChallengeProducao): trata da parte de produção (cozinha e entrega);
+  * [Microserviço Orquestrador](https://github.com/4SOAT-G48/TechChallengeOrquestrador): serviço de orquestração das mensagens entre os serviços;
 * Miro: [Event Storm](https://miro.com/app/board/uXjVMlocu7s=/?share_link_id=789669365064);
 * Swagger: [Ao executar o projeto](http://localhost:8081/swagger-ui/index.html#);
   * Este documento é vivo e acompanha a evolução do código, por isso é vinculado a execução do projeto;
@@ -27,7 +31,7 @@
 
 ***
 
-[Levantamento e análise](https://github.com/4SOAT-G48/TechChallenge/wiki/Levantamento-e-an%C3%A1lise)
+[Levantamento e análise](https://github.com/4SOAT-G48/TechChallengeDocs/wiki/Levantamento-e-an%C3%A1lise)
 <details>
 
 <summary>Resumo</summary>
@@ -40,7 +44,7 @@ Também é possível ter o link do Miro com os dados do Event Storm.
 
 ***
 
-[Arquitetura](https://github.com/4SOAT-G48/TechChallenge/wiki/Arquitetura)
+[Arquitetura](https://github.com/4SOAT-G48/TechChallengeDocs/wiki/Arquitetura)
 <details>
 
 <summary>Resumo</summary>
